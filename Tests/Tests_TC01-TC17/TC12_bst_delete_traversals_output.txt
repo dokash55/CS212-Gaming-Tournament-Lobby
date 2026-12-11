@@ -1,0 +1,442 @@
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: Root (ID 50).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: L (ID 30).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: R (ID 70).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: LL (ID 20).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: LR (ID 40).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: RL (ID 60).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: RR (ID 80).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Order (1=inorder 2=preorder 3=postorder): Players, inorder (sorted by ID) (7 total):
+ID     Name                Wins  Losses  Team     In queue
+-------------------------------------------------------------
+20     LL                  0     0       -        no
+30     L                   0     0       -        no
+40     LR                  0     0       -        no
+50     Root                0     0       -        no
+60     RL                  0     0       -        no
+70     R                   0     0       -        no
+80     RR                  0     0       -        no
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Order (1=inorder 2=preorder 3=postorder): Players, preorder (7 total):
+ID     Name                Wins  Losses  Team     In queue
+-------------------------------------------------------------
+50     Root                0     0       -        no
+30     L                   0     0       -        no
+20     LL                  0     0       -        no
+40     LR                  0     0       -        no
+70     R                   0     0       -        no
+60     RL                  0     0       -        no
+80     RR                  0     0       -        no
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Order (1=inorder 2=preorder 3=postorder): Players, postorder (7 total):
+ID     Name                Wins  Losses  Team     In queue
+-------------------------------------------------------------
+20     LL                  0     0       -        no
+40     LR                  0     0       -        no
+30     L                   0     0       -        no
+60     RL                  0     0       -        no
+80     RR                  0     0       -        no
+70     R                   0     0       -        no
+50     Root                0     0       -        no
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player Root (ID 50) deleted. Removed from: BST.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Order (1=inorder 2=preorder 3=postorder): Players, inorder (sorted by ID) (6 total):
+ID     Name                Wins  Losses  Team     In queue
+-------------------------------------------------------------
+20     LL                  0     0       -        no
+30     L                   0     0       -        no
+40     LR                  0     0       -        no
+60     RL                  0     0       -        no
+70     R                   0     0       -        no
+80     RR                  0     0       -        no
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Order (1=inorder 2=preorder 3=postorder): Players, preorder (6 total):
+ID     Name                Wins  Losses  Team     In queue
+-------------------------------------------------------------
+60     RL                  0     0       -        no
+30     L                   0     0       -        no
+20     LL                  0     0       -        no
+40     LR                  0     0       -        no
+70     R                   0     0       -        no
+80     RR                  0     0       -        no
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Order (1=inorder 2=preorder 3=postorder): Players, postorder (6 total):
+ID     Name                Wins  Losses  Team     In queue
+-------------------------------------------------------------
+20     LL                  0     0       -        no
+40     LR                  0     0       -        no
+30     L                   0     0       -        no
+80     RR                  0     0       -        no
+70     R                   0     0       -        no
+60     RL                  0     0       -        no
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+----- Lobby status -----
+Registered players : 6 / 50 (BST height 3)
+Waiting queue      : 0 (empty)
+Results stack      : 0 (empty)
+Team Red    : 0
+Team Blue   : 0
+Team Green  : 0
+Team Yellow : 0
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Goodbye!

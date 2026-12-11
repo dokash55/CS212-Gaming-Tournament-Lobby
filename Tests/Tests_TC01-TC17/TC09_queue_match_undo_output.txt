@@ -1,0 +1,376 @@
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: Ali (ID 1).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: Sara (ID 2).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: Omar (ID 3).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Ali joined the queue (position 1).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Sara joined the queue (position 2).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Omar joined the queue (position 3).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Waiting queue (3 players):
+  1. Ali (ID 1)  <- front
+  2. Sara (ID 2)
+  3. Omar (ID 3)  <- rear
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Match: Ali vs Sara
+  1) Ali wins
+  2) Sara wins
+Who won (1 or 2)? Result recorded: Sara beat Ali.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Latest result (peek): Sara beat Ali
+Recent results, newest first (showing 1 of 1):
+  1. Sara beat Ali
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Waiting queue (1 player):
+  1. Omar (ID 3)  <- front  <- rear
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Latest result (peek): Sara beat Ali
+Recent results, newest first (showing 1 of 1):
+  1. Sara beat Ali
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Undo: removed the last result (Sara beat Ali) and restored the win/loss counts.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+No match results yet.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Leaderboard (sorted by wins):
+Rank  ID     Name                Wins  Losses
+-------------------------------------------------
+1     1      Ali                 0     0
+2     2      Sara                0     0
+3     3      Omar                0     0
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Goodbye!

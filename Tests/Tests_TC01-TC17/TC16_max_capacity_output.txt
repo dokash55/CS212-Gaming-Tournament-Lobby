@@ -1,0 +1,1279 @@
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P1 (ID 1).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P2 (ID 2).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P3 (ID 3).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P4 (ID 4).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P5 (ID 5).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P6 (ID 6).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P7 (ID 7).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P8 (ID 8).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P9 (ID 9).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P10 (ID 10).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P11 (ID 11).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P12 (ID 12).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P13 (ID 13).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P14 (ID 14).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P15 (ID 15).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P16 (ID 16).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P17 (ID 17).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P18 (ID 18).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P19 (ID 19).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P20 (ID 20).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P21 (ID 21).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P22 (ID 22).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P23 (ID 23).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P24 (ID 24).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P25 (ID 25).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P26 (ID 26).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P27 (ID 27).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P28 (ID 28).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P29 (ID 29).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P30 (ID 30).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P31 (ID 31).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P32 (ID 32).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P33 (ID 33).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P34 (ID 34).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P35 (ID 35).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P36 (ID 36).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P37 (ID 37).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P38 (ID 38).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P39 (ID 39).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P40 (ID 40).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P41 (ID 41).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P42 (ID 42).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P43 (ID 43).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P44 (ID 44).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P45 (ID 45).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P46 (ID 46).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P47 (ID 47).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P48 (ID 48).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P49 (ID 49).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: P50 (ID 50).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Cannot register: the lobby is full (50 players).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+----- Lobby status -----
+Registered players : 50 / 50 (BST height 50)
+Waiting queue      : 0 (empty)
+Results stack      : 0 (empty)
+Team Red    : 0
+Team Blue   : 0
+Team Green  : 0
+Team Yellow : 0
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Goodbye!

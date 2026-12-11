@@ -1,0 +1,96 @@
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: A (ID 1).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): A joined the queue (position 1).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Cannot start a match: at least 2 players must be waiting (now 1).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Goodbye!

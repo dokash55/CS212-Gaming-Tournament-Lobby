@@ -1,0 +1,343 @@
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: Ali (ID 1).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Player name: Player registered: Sara (ID 2).
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Team (1=Red 2=Blue 3=Green 4=Yellow): Ali joined team Red.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Team (1=Red 2=Blue 3=Green 4=Yellow): Sara joined team Red.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Team (1=Red 2=Blue 3=Green 4=Yellow): Ali is already in team Red. Remove the player from it first.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Team (1=Red 2=Blue 3=Green 4=Yellow): Ali moved from team Red to team Blue.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Team (1=Red 2=Blue 3=Green 4=Yellow): Player ID (1-99999): Ali (ID 1) IS in team Blue.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Team (1=Red 2=Blue 3=Green 4=Yellow): Player ID (1-99999): ID 1 is NOT in team Red.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Team (1=Red 2=Blue 3=Green 4=Yellow): Team Blue members (1 member): Ali
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Team (1=Red 2=Blue 3=Green 4=Yellow): Team Red members (1 member): Sara
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Ali was removed from team Blue.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Player ID (1-99999): Ali is not in any team.
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+----- Lobby status -----
+Registered players : 2 / 50 (BST height 2)
+Waiting queue      : 0 (empty)
+Results stack      : 0 (empty)
+Team Red    : 1
+Team Blue   : 0
+Team Green  : 0
+Team Yellow : 0
+
+========= Gaming Tournament Lobby =========
+ 1. Register player
+ 2. Delete player
+ 3. Search player by ID
+ 4. Update player name
+ 5. Display all players
+ 6. Join waiting queue
+ 7. Leave waiting queue
+ 8. Show waiting queue
+ 9. Play next match
+10. Show recent results
+11. Undo last result
+12. Add player to a team
+13. Remove player from a team
+14. Search player in a team
+15. Show team members
+16. Leaderboard
+17. Show lobby status
+18. Move player to another team
+ 0. Exit
+===========================================
+Your choice: 
+Goodbye!
